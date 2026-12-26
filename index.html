@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تعريبات البكري للألعاب | Albakry Games</title>
+  <meta name="description" content="الموقع الرسمي لمشروع تعريبات البكري للألعاب (Albakry Games) — تعريب الألعاب الاستراتيجية، مودات الأندرويد بدون كراش، وأدوات اللعب الأونلاين مثل Stronghold Crusader Arabic PRO وAlbakry Ranger." />
+  <meta name="theme-color" content="#060912" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="تعريبات البكري للألعاب | Albakry Games" />
+  <meta property="og:description" content="تعريب الألعاب الاستراتيجية، مودات الأندرويد، وأدوات اللعب الأونلاين مفتوحة المصدر." />
+  <meta property="og:url" content="https://mohbakry700-source.github.io/" />
+
+  <!-- Inline Gold Crest Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23060912'/%3E%3Cpath d='M32 10L50 18V33C50 44.5 42.2 52.8 32 56C21.8 52.8 14 44.5 14 33V18L32 10Z' fill='none' stroke='%23F5C542' stroke-width='4'/%3E%3Cpath d='M32 20L39 38H34.5L32 31.5L29.5 38H25L32 20Z' fill='%23F5C542'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Cairo & Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandLink">
+        <span class="brand-crest" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5L20 6V12.2C20 17.1 16.6 20.6 12 22C7.4 20.6 4 17.1 4 12.2V6L12 2.5Z" stroke="#F5C542" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M12 7.5L15.4 15.8H13.3L12 12.4L10.7 15.8H8.6L12 7.5Z" fill="#F5C542" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span data-i18n="brand_name">تعريبات البكري للألعاب</span>
+          <span class="brand-sub">Albakry Games</span>
+        </span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#projects" data-i18n="nav_projects">المشاريع</a></li>
+          <li><a href="#stats" data-i18n="nav_stats">إحصائيات GitHub</a></li>
+          <li><a href="#community" data-i18n="nav_community">المجتمع والتواصل</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          <span id="langToggleText">EN</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <ul>
+      <li><a href="#projects" class="mobile-nav-link" data-i18n="nav_projects">المشاريع</a></li>
+      <li><a href="#stats" class="mobile-nav-link" data-i18n="nav_stats">إحصائيات GitHub</a></li>
+      <li><a href="#community" class="mobile-nav-link" data-i18n="nav_community">المجتمع والتواصل</a></li>
+      <li><a href="https://t.me/Albakry_Games99" target="_blank" rel="noopener noreferrer" class="mobile-nav-link" data-i18n="btn_telegram">قناة التليجرام</a></li>
+    </ul>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="reveal">
+          <span class="hero-eyebrow" data-i18n="hero_eyebrow">منصة التعريب والمودات العربية للأندرويد</span>
+          <h1 class="hero-title" data-i18n-html="hero_title">
+            تعريبات البكري للألعاب <span class="accent">بجودة احترافية</span> وتجربة أونلاين متكاملة
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            نطوّر تعريبات دقيقة للألعاب الاستراتيجية الكلاسيكية على الأندرويد، ونجهّز حزم مودات مستقرة بدون كراش، مع أدوات لعب جماعي أونلاين مخصصة لمجتمع اللاعبين العرب.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="heroProjectsBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              </svg>
+              <span data-i18n="btn_browse">تصفح المشاريع</span>
+            </a>
+
+            <a href="https://t.me/Albakry_Games99" target="_blank" rel="noopener noreferrer" class="btn btn-glass" id="heroTelegramBtn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.9 4.2c.2-.9-.6-1.6-1.4-1.3L2.8 9.8c-.9.3-.9 1.6.1 1.9l4.5 1.4 1.7 5.4c.2.8 1.2 1 1.8.4l2.5-2.4 4.8 3.5c.7.5 1.8.1 2-.8l1.7-15zM9.2 13.7l8.3-5.2-6.6 6.8-.4 3-1.3-4.6z" />
+              </svg>
+              <span data-i18n="btn_telegram">قناة التليجرام</span>
+            </a>
+
+            <a href="https://github.com/mohbakry700-source" target="_blank" rel="noopener noreferrer" class="btn btn-glass" id="heroGithubBtn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.9-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z" />
+              </svg>
+              <span data-i18n="btn_github">حساب GitHub</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <div class="hero-metric-val">571+</div>
+              <div class="hero-metric-label" data-i18n="metric_strings">نص معرّب بدقة</div>
+            </div>
+            <div>
+              <div class="hero-metric-val">6</div>
+              <div class="hero-metric-label" data-i18n="metric_mods">حزم مودات بدون كراش</div>
+            </div>
+            <div>
+              <div class="hero-metric-val">16KB</div>
+              <div class="hero-metric-label" data-i18n="metric_arch">دعم أندرويد الحديث</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flagship Release Showcase Card -->
+        <aside class="hero-showcase reveal" aria-label="Featured Release">
+          <div class="showcase-header">
+            <span class="showcase-tag" data-i18n="showcase_tag">الإصدار الأبرز</span>
+            <span class="showcase-version">v1.2.1 PRO • GPL-3.0</span>
+          </div>
+          <h2 class="showcase-title">Stronghold Crusader Arabic PRO</h2>
+          <p class="showcase-desc" data-i18n="showcase_desc">
+            لانشر صلاح الدين المعرّب بالكامل للأندرويد مع أكثر من 50 خيار UCP، وإصلاح أزرار المناوشات، وربط مباشر مع Albakry Ranger.
+          </p>
+          <ul class="showcase-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              <span data-i18n="showcase_item_1">حزمة التعريب الرسمية Albakry_Arabic_Crusader_v1.2.1.zip</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              <span data-i18n="showcase_item_2">6 مودات جاهزة للأندرويد (Evrey, Firefly, Krarilotus, Winter Snow...)</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              <span data-i18n="showcase_item_3">زر مباشر لتطبيق Albakry Ranger مع نسخ تلقائي لـ IP الغرفة</span>
+            </li>
+          </ul>
+          <a href="https://github.com/mohbakry700-source/Stronghold-Crusader-Arabic-PRO" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="showcaseRepoBtn">
+            <span data-i18n="btn_view_repo">عرض المستودع على GitHub</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker" data-i18n="projects_kicker">أعمالنا ومشاريعنا</span>
+            <h2 class="section-title" data-i18n="projects_title">المشاريع المميزة</h2>
+            <p class="section-subtitle" data-i18n="projects_subtitle">
+              تصفح أحدث التعريبات، تطبيقات اللعب الأونلاين، وأدوات التطوير المخصصة لمنصة الأندرويد.
+            </p>
+          </div>
+
+          <!-- Interactive Filter Buttons -->
+          <div class="filter-bar" role="tablist" aria-label="Project categories" id="projectFilters">
+            <button type="button" class="filter-btn active" data-filter="all" id="filterAll" role="tab" aria-selected="true" data-i18n="filter_all">الكل</button>
+            <button type="button" class="filter-btn" data-filter="localization" id="filterLocalization" role="tab" aria-selected="false" data-i18n="filter_localization">تعريبات</button>
+            <button type="button" class="filter-btn" data-filter="online" id="filterOnline" role="tab" aria-selected="false" data-i18n="filter_online">أونلاين</button>
+            <button type="button" class="filter-btn" data-filter="tools" id="filterTools" role="tab" aria-selected="false" data-i18n="filter_tools">أدوات</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: Stronghold Crusader 1.2.1 Arabic PRO -->
+          <article class="project-card reveal" data-categories="localization online">
+            <div>
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 21h16M5 21V9l3-2V4h2v2h4V4h2v3l3 2v12" />
+                    <path d="M10 21v-5a2 2 0 0 1 4 0v5" />
+                  </svg>
+                </div>
+                <span class="project-category" data-i18n="cat_localization">تعريبات</span>
+              </div>
+              <h3 class="project-title">Stronghold Crusader 1.2.1 Arabic PRO</h3>
+              <p class="project-desc" data-i18n="proj1_desc">
+                تعريب كامل للانشر (571 نص + أكثر من 50 خيار UCP بالعربي) وإصلاح أزرار المناوشات ودعم معمارية 16KB، مع حزمة التعريب الرسمية و6 مودات بدون كراش ومبني على phys-winner/pc_decomp_strhld.
+              </p>
+              <div class="project-tags">
+                <span class="tag">571 Strings</span>
+                <span class="tag">50+ UCP Options</span>
+                <span class="tag">6 Mod Packs</span>
+                <span class="tag">GPL-3.0</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/mohbakry700-source/Stronghold-Crusader-Arabic-PRO" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="proj1RepoBtn">
+                <span data-i18n="btn_open_repo">فتح المستودع</span>
+              </a>
+              <a href="https://github.com/mohbakry700-source/Stronghold-Crusader-Arabic-PRO/releases" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                <span data-i18n="btn_releases">الإصدارات (Releases)</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Albakry Ranger -->
+          <article class="project-card reveal" data-categories="online">
+            <div>
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3.6 9h16.8M3.6 15h16.8M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18" />
+                  </svg>
+                </div>
+                <span class="project-category" data-i18n="cat_online">أونلاين</span>
+              </div>
+              <h3 class="project-title">Albakry Ranger</h3>
+              <p class="project-desc" data-i18n="proj2_desc">
+                تطبيق اللعب الأونلاين المخصص للعبة صلاح الدين على الأندرويد؛ يوفّر غرف لعب منظمة واتصال VPN مدمج عبر VpnService مع نسخ تلقائي لـ IP الغرفة وربط مباشر داخل اللانشر.
+              </p>
+              <div class="project-tags">
+                <span class="tag">VpnService</span>
+                <span class="tag" data-i18n="tag_rooms">غرف لعب</span>
+                <span class="tag" data-i18n="tag_auto_ip">نسخ تلقائي للـ IP</span>
+                <span class="tag">Android</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://t.me/Albakry_Games99" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="proj2TelegramBtn">
+                <span data-i18n="btn_get_telegram">التحديثات على تليجرام</span>
+              </a>
+              <a href="https://albakry-games.albakrygames.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                <span data-i18n="btn_mirror">الموقع البديل</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Mount & Blade: Warband -->
+          <article class="project-card reveal" data-categories="localization">
+            <div>
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 17.5L3 6V3h3l11.5 11.5" />
+                    <path d="M13 19l6-6M16 16l4 4M19 21l2-2" />
+                  </svg>
+                </div>
+                <span class="project-category" data-i18n="cat_localization">تعريبات</span>
+              </div>
+              <h3 class="project-title">Mount &amp; Blade: Warband</h3>
+              <p class="project-desc" data-i18n="proj3_desc">
+                تعريبات مخصصة وحزم خطوط عربية عالية الوضوح للعبة Mount &amp; Blade: Warband على الأندرويد، إلى جانب دعم وتجهيز أشهر المودات مثل Ottoman Scenario وDiplomacy.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Ottoman Scenario</span>
+                <span class="tag">Diplomacy</span>
+                <span class="tag" data-i18n="tag_fonts">خطوط عربية</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://t.me/Albakry_Games99" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="proj3TelegramBtn">
+                <span data-i18n="btn_browse_channel">تصفح في القناة</span>
+              </a>
+              <a href="https://albakry-games.albakrygames.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
+                <span data-i18n="btn_downloads">صفحة التحميلات</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: Android Localization & Dev Tools -->
+          <article class="project-card reveal" data-categories="tools">
+            <div>
+              <div class="project-top">
+                <div class="project-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                  </svg>
+                </div>
+                <span class="project-category" data-i18n="cat_tools">أدوات</span>
+              </div>
+              <h3 class="project-title" data-i18n="proj4_title">أدوات تعريب وتطوير الأندرويد</h3>
+              <p class="project-desc" data-i18n="proj4_desc">
+                مجموعة أدوات مخصصة للمترجمين ومطوري المودات على الموبايل لتسهيل استخراج النصوص، معالجة اتجاه الخط العربي (RTL)، وبناء حزم التعديلات وتجربتها بسرعة وكفاءة.
+              </p>
+              <div class="project-tags">
+                <span class="tag" data-i18n="tag_rtl">دعم العربية RTL</span>
+                <span class="tag" data-i18n="tag_modding">تطوير المودات</span>
+                <span class="tag">Open Source</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/mohbakry700-source" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="proj4GithubBtn">
+                <span data-i18n="btn_explore_github">استكشف على GitHub</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live GitHub Stats Section -->
+    <section class="section" id="stats">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker" data-i18n="stats_kicker">تحديث مباشر من GitHub</span>
+            <h2 class="section-title" data-i18n="stats_title">إحصائيات حيّة للمشاريع</h2>
+            <p class="section-subtitle" data-i18n="stats_subtitle">
+              يتم جلب البيانات تلقائياً من GitHub API لحساب mohbakry700-source مع عرض بديل أنيق في حال انقطاع الاتصال.
+            </p>
+          </div>
+
+          <div class="stats-status" id="statsStatus" aria-live="polite">
+            <span class="status-dot" id="statsStatusDot"></span>
+            <span id="statsStatusText" data-i18n="stats_loading">جاري الاتصال بـ GitHub...</span>
+          </div>
+        </div>
+
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <div class="stat-value" id="statRepos">6</div>
+            <div class="stat-label" data-i18n="stat_repos_label">المستودعات العامة</div>
+            <div class="stat-hint" data-i18n="stat_repos_hint">مستودعات مفتوحة على GitHub</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-value" id="statStars">0</div>
+            <div class="stat-label" data-i18n="stat_stars_label">إجمالي النجوم</div>
+            <div class="stat-hint" data-i18n="stat_stars_hint">تقييمات ودعم المجتمع</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-value" id="statLatestRelease">v1.2.1</div>
+            <div class="stat-label" data-i18n="stat_release_label">أحدث إصدار</div>
+            <div class="stat-hint" id="statReleaseHint" data-i18n="stat_release_hint">Stronghold Crusader Arabic PRO</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-value" id="statFollowers">0</div>
+            <div class="stat-label" data-i18n="stat_followers_label">متابعو GitHub</div>
+            <div class="stat-hint" data-i18n="stat_followers_hint">حساب mohbakry700-source</div>
+          </div>
+        </div>
+
+        <!-- Live Recent Repositories Feed -->
+        <div class="repos-panel reveal">
+          <div class="repos-panel-header">
+            <h3 class="repos-panel-title" data-i18n="repos_feed_title">أحدث المستودعات المحدّثة</h3>
+            <a href="https://github.com/mohbakry700-source?tab=repositories" target="_blank" rel="noopener noreferrer" class="community-link">
+              <span data-i18n="btn_all_repos">عرض جميع المستودعات</span>
+            </a>
+          </div>
+          <div class="repos-list" id="reposList">
+            <!-- Populated dynamically by app.js with instant fallback items -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community & Contact Section -->
+    <section class="section" id="community">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker" data-i18n="community_kicker">انضم إلينا</span>
+            <h2 class="section-title" data-i18n="community_title">التواصل والمجتمع</h2>
+            <p class="section-subtitle" data-i18n="community_subtitle">
+              تابع أحدث التعريبات، حزم المودات، وتحديثات اللعب الأونلاين عبر قنواتنا الرسمية.
+            </p>
+          </div>
+        </div>
+
+        <div class="community-grid">
+          <a href="https://t.me/Albakry_Games99" target="_blank" rel="noopener noreferrer" class="community-card reveal" id="communityTelegramCard">
+            <div>
+              <div class="community-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M21.9 4.2c.2-.9-.6-1.6-1.4-1.3L2.8 9.8c-.9.3-.9 1.6.1 1.9l4.5 1.4 1.7 5.4c.2.8 1.2 1 1.8.4l2.5-2.4 4.8 3.5c.7.5 1.8.1 2-.8l1.7-15zM9.2 13.7l8.3-5.2-6.6 6.8-.4 3-1.3-4.6z" />
+                </svg>
+              </div>
+              <h3 class="community-title" data-i18n="comm_tg_title">قناة التليجرام الرسمية</h3>
+              <p class="community-desc" data-i18n="comm_tg_desc">المصدر الأسرع للإصدارات الجديدة، شروحات التثبيت، وتحديثات غرف اللعب الأونلاين.</p>
+            </div>
+            <span class="community-link" data-i18n="comm_tg_cta">انضم إلى @Albakry_Games99 ←</span>
+          </a>
+
+          <a href="https://albakry-games.albakrygames.workers.dev/" target="_blank" rel="noopener noreferrer" class="community-card reveal" id="communityMirrorCard">
+            <div>
+              <div class="community-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <h3 class="community-title" data-i18n="comm_web_title">الموقع البديل (Cloudflare)</h3>
+              <p class="community-desc" data-i18n="comm_web_desc">بوابتنا البديلة السريعة للوصول إلى الأرشيف وروابط المشاريع في أي وقت.</p>
+            </div>
+            <span class="community-link" data-i18n="comm_web_cta">زيارة الموقع البديل ←</span>
+          </a>
+
+          <a href="https://github.com/mohbakry700-source" target="_blank" rel="noopener noreferrer" class="community-card reveal" id="communityGithubCard">
+            <div>
+              <div class="community-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.9-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z" />
+                </svg>
+              </div>
+              <h3 class="community-title" data-i18n="comm_gh_title">حساب GitHub الرسمي</h3>
+              <p class="community-desc" data-i18n="comm_gh_desc">مستودعات الأكواد مفتوحة المصدر، إصدارات Releases، وتوثيق المشاريع برخصها الرسمية.</p>
+            </div>
+            <span class="community-link" data-i18n="comm_gh_cta">تصفح mohbakry700-source ←</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#top" class="brand">
+          <span class="brand-crest" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.5L20 6V12.2C20 17.1 16.6 20.6 12 22C7.4 20.6 4 17.1 4 12.2V6L12 2.5Z" stroke="#F5C542" stroke-width="1.8" stroke-linejoin="round" />
+              <path d="M12 7.5L15.4 15.8H13.3L12 12.4L10.7 15.8H8.6L12 7.5Z" fill="#F5C542" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span data-i18n="brand_name">تعريبات البكري للألعاب</span>
+            <span class="brand-sub">Albakry Games</span>
+          </span>
+        </a>
+
+        <ul class="footer-links">
+          <li><a href="https://t.me/Albakry_Games99" target="_blank" rel="noopener noreferrer" data-i18n="footer_telegram">تليجرام</a></li>
+          <li><a href="https://albakry-games.albakrygames.workers.dev/" target="_blank" rel="noopener noreferrer" data-i18n="footer_mirror">الموقع البديل</a></li>
+          <li><a href="https://github.com/mohbakry700-source" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://github.com/mohbakry700-source/Stronghold-Crusader-Arabic-PRO" target="_blank" rel="noopener noreferrer">Stronghold Crusader PRO</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-disclaimer" data-i18n-html="footer_disclaimer">
+        <strong>تنويه قانوني:</strong> يقدّم موقع <strong>تعريبات البكري للألعاب (Albakry Games)</strong> تعريبات ومودات وأدوات مفتوحة المصدر فقط، ولا يقوم بتوزيع أو استضافة أي ملفات لألعاب تجارية أصلية. يجب على المستخدم امتلاك نسخة أصلية من الألعاب، وتلتزم جميع المشاريع المنشورة برخصها المفتوحة (مثل GNU GPL v3.0) مع حفظ كامل الحقوق للمطورين الأصليين.
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer_copy">© 2026 تعريبات البكري للألعاب | Albakry Games. جميع الحقوق محفوظة وفق الرخص المفتوحة.</span>
+        <span>Hosted on GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
